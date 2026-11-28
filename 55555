@@ -1,4 +1,4 @@
-#1. Introducción al procesamiento digital de señales
+## Introducción al procesamiento digital de señales
 
 El procesamiento digital de señales (DSP) consiste en convertir señales del mundo físico en datos numéricos que un microcontrolador puede interpretar y procesar. En el ESP32, este procedimiento permite recibir información de sensores, realizar cálculos y mostrar resultados en dispositivos como pantallas LCD.
 
