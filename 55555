@@ -1,0 +1,65 @@
+#1. Introducción al procesamiento digital de señales
+
+El procesamiento digital de señales (DSP) consiste en convertir señales del mundo físico en datos numéricos que un microcontrolador puede interpretar y procesar. En el ESP32, este procedimiento permite recibir información de sensores, realizar cálculos y mostrar resultados en dispositivos como pantallas LCD.
+
+Señales analógicas
+
+Son señales que pueden tomar diferentes valores de manera continua a lo largo del tiempo. Por ejemplo, la temperatura, la presión y la intensidad de la luz.
+
+Señales digitales
+
+Son señales representadas mediante valores numéricos definidos. El microcontrolador utiliza estos valores para realizar operaciones, tomar decisiones y controlar dispositivos.
+
+Conversión analógica-digital (ADC)
+
+Es el proceso mediante el cual el ESP32 transforma un voltaje analógico en un número digital que puede ser interpretado por un programa.
+
+Conceptos importantes:
+
+ADC: conversor analógico-digital.
+
+Resolución: cantidad de valores que puede representar el conversor.
+
+Muestreo: captura de valores de una señal en determinados intervalos de tiempo.
+
+Cuantización: asignación de cada muestra a un valor digital aproximado.
+
+2. Muestreo de señales
+
+El muestreo consiste en medir una señal analógica en intervalos de tiempo determinados para obtener una secuencia de datos.
+
+Conceptos principales:
+
+Muestra: valor de una señal capturado en un instante específico.
+
+Periodo de muestreo (Ts): tiempo que transcurre entre dos mediciones consecutivas.
+
+Frecuencia de muestreo (fs): cantidad de muestras obtenidas por segundo.
+
+Fórmula:
+
+fs = 1 / Ts
+
+Ejemplo:
+
+Si el ESP32 realiza una lectura cada 100 milisegundos:
+
+Ts = 0,1 segundos
+
+fs = 1 / 0,1 = 10 Hz
+
+Esto significa que el microcontrolador obtiene 10 muestras por segundo.
+
+Teorema de Nyquist
+
+Establece que la frecuencia de muestreo debe ser superior al doble de la frecuencia máxima de la señal para evitar errores de interpretación.
+
+Fórmula:
+
+fs > 2 × fmax
+
+Aliasing
+
+Es un error que aparece cuando una señal se muestrea a una frecuencia demasiado baja. Esto provoca que el sistema interprete incorrectamente la frecuencia o el comportamiento de la señal original.
+
+Punto clave: una frecuencia de muestreo adecuada permite obtener mediciones más confiables.
